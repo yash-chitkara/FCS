@@ -1,0 +1,5 @@
+Aim 
+To create and configure a cloud-based virtual machine and perform basic Linux operations on the virtual machine. 
+A Virtual Machine (VM) is a software-based computer that runs on a physical computer or cloud infrastructure. 
+A cloud-based virtual machine is a VM hosted on a cloud platform. Users can access and manage it through the Internet. 
+In this experiment, an Ubuntu Linux VM is created using Google Cloud Compute Engine. 
