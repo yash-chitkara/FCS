@@ -1,0 +1,1 @@
+5.	Write programs to create and manage processes using system calls such as fork(), exec(), and wait(). Study parent–child relationships and process lifecycle behaviour in Linux. 
